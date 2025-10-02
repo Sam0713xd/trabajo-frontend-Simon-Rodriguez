@@ -1,0 +1,175 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --blue-50: #0d6efd;
+    --grey-50: #f9f9f9;
+    --grey-100: #e0e0e0;
+    --grey-400: #4a4a4a;
+}
+body{
+    display: grid;
+    grid-template-rows: 60px 1fr;
+    background-color: var(--grey-50);
+    font-family: Arial, sans-serif;
+}
+.encabezado{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--grey-100);
+    height: 60px;
+    padding: 0 20px;
+}
+.logoQ{
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--grey-400);
+    letter-spacing: 2px;
+}
+.userInfo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--grey-400);
+    font-size: 14px;
+}
+.layout{
+    display: grid;
+    grid-template-columns: 280px 1fr;
+}
+.barraLateral{
+    background-color: #69727C;
+    color :#ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.barraLateral a{
+    color: var(--white-400);
+    padding: 18px 20px;
+    display: block;
+}
+.barraLateral a:hover{
+    background-color: #c6cace;
+    color: #69727C;
+}
+
+.pg{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 0 20px;
+}
+h1{
+    color: var(--grey-400);
+    font-size: 20px;
+    font-weight: 100;
+}
+.txtAzul{
+    color: #27aae1;
+    font-size: 20px;
+    align-items: center;
+
+}
+
+.informacionEstudiante{
+    background: #ffffff;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--grey-100);
+}
+.formInfoEstudiante{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 10px;
+}
+.formInfoEstudiante input, .formInfoEstudiante select{
+    grid-column: span 1;
+    height: 35px;
+    border: 1px solid var(--grey-100);
+    border-radius: 5px;
+    padding: 0 10px;
+}
+
+.Gener {
+    display: flex;
+    gap: 10px; 
+    align-items: center;
+}
+
+.cursosRe{
+    margin: 20px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--grey-100);
+}
+.cursosRe table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+.cursosRe th, .cursosRe td{
+    border: 1px solid var(--grey-100);
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+.cursosRe th{
+    background-color: #006994;
+    color: #ffffff;
+}
+.sectformsPart-Buttons{
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    gap: 10px;
+}
+.btnGuardar{
+    background-color: var(--blue-50);
+    border:none;
+    color:#ffffff;
+    min-width: 130px;
+    height: 42px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+.btnGuardar:hover{
+    background-color:#ffffff;
+    color:var(--blue-50);
+    border: 2px solid var(--blue-50);
+}
+.btnCancelar{
+    background-color: #ffffff;
+    border: 2px solid var(--blue-50);
+    color:var(--blue-50);
+    min-width: 130px;
+    height: 42px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+.btnCancelar:hover{
+    background-color: var(--blue-50);
+    color: #ffffff;
+}
+
+
+.identificacion {
+    display: flex;
+}
+
+.grado {
+    display: flex;
+}
+
+
+

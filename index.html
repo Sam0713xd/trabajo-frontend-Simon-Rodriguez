@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quipux - Administración de estudiantes</title>
+    <link rel="stylesheet" href="Assets/styles.css">
+</head>
+<body>
+    <header class="encabezado">
+        <img src="Assets/Captura de pantalla 2025-10-01 150303.png">
+        <div class="userInfo">
+            <span>Simon Rodriguez Taborda</span>
+            <img src="Assets/Captura de pantalla 2025-10-01 160444.png">
+        </div>
+    </header>
+
+    <div class="layout">
+        <aside class="barraLateral">
+            <nav>
+                <ul>
+                    <li><a>Estudiantes</a></li>
+                    <li><a>Grupos</a></li>
+                    <li><a>Materias</a></li>
+                    <li><a>Evaluaciones</a></li>
+                    <li><a>Informes</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main>
+            <article class="pg">
+                <h1>
+                    <label class="txtAzul">Administración de estudiantes / </label>
+                    <label>Estudiante</label>
+                </h1>
+            </article>
+
+                <section class="informacionEstudiante">
+    <h3 class="txtAzul">Información del estudiante</h3>
+    <form class="formInfoEstudiante">
+        <div>
+            <label>Código</label>
+            <input type="text" value="2022001">
+        </div>
+
+        <div >
+  <label>Identificación</label>
+  <div class="identificacion">
+    <select>
+      <option>TI</option>
+    </select>
+    <input type="text" placeholder="Número documento">
+  </div>
+</div>
+
+        <div>
+            <label>Primer nombre</label>
+            <input type="text" placeholder="Ingrese el primer nombre">
+        </div>
+
+        <div>
+            <label>Segundo nombre</label>
+            <input type="text" placeholder="Ingrese el segundo nombre">
+        </div>
+
+        <div>
+            <label>Primer apellido</label>
+            <input type="text" placeholder="Ingrese el primer apellido">
+        </div>
+
+        <div>
+            <label>Segundo apellido</label>
+            <input type="text" placeholder="Ingrese el segundo apellido">
+        </div>
+
+        <div>
+            <label>Sexo</label>
+            <div class="Gener">
+                <input type="radio"> Femenino
+                <input type="radio"> Masculino
+            </div>
+        </div>
+
+        <div>
+            <label>Fecha de nacimiento</label>
+            <input type="date">
+        </div>
+
+        <div>
+            <label>Teléfono residencia</label>
+            <input type="tel">
+        </div>
+
+        <div>
+            <label>Celular</label>
+            <input type="tel">
+        </div>
+
+        <div>
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="ejemplo@correo.com">
+        </div>
+
+        <div>
+            <label>Ciudad de residencia</label>
+            <select><option>Seleccionar</option></select>
+        </div>
+
+        <div>
+            <label>Dirección de residencia</label>
+            <input type="text" placeholder="Ej. Carrera 12 #45-78 Piso 2">
+        </div>
+
+        <div>
+            <label class="grado">Grado</label>
+            <input type="text">
+        </div>
+
+        <div>
+            <label>Grupo</label>
+            <input type="text">
+        </div>
+    </form>
+</section>
+
+            <section class="cursosRe">
+                <h3>Cursos realizados</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Año</th>
+                            <th>Grado</th>
+                            <th>Grupo</th>
+                            <th>Estado</th>
+                            <th>Nota promedio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2022101</td>
+                            <td>2022</td>
+                            <td>10</td>
+                            <td>A</td>
+                            <td>En curso</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>2021102</td>
+                            <td>2021</td>
+                            <td>9</td>
+                            <td>C</td>
+                            <td>Aprobado</td>
+                            <td>4.0</td>
+                        </tr>
+                        <tr>
+                            <td>2020103</td>
+                            <td>2020</td>
+                            <td>9</td>
+                            <td>B</td>
+                            <td>Reprobado</td>
+                            <td>2.4</td>
+                        </tr>
+                        <tr>
+                            <td>2019104</td>
+                            <td>2019</td>
+                            <td>8</td>
+                            <td>B</td>
+                            <td>Aprobado</td>
+                            <td>3.6</td>
+                        </tr>
+                        <tr>
+                            <td>2018105</td>
+                            <td>2018</td>
+                            <td>7</td>
+                            <td>A</td>
+                            <td>Aprobado</td>
+                            <td>3.8</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="sectformsPart sectformsPart-Buttons">
+                <button class="btnGuardar">Guardar</button>
+                <button class="btnCancelar">Cancelar</button>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
